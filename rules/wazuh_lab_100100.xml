@@ -1,0 +1,7 @@
+<group name="lab_custom,">
+  <rule id="100100" level="8">
+    <decoded_as>json</decoded_as>
+    <field name="lab_event">^policy_violation$</field>
+    <description>Lab: Security policy violation detected</description>
+  </rule>
+</group>

@@ -1,0 +1,16 @@
+logs/
+reports/
+screenshots/
+config/
+__pycache__/
+*.pyc
+*.jsonl
+*.csv
+*.evtx
+*.log
+.env
+venv/
+.venv/
+*.pem
+*.key
+*backup*
